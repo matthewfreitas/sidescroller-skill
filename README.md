@@ -25,7 +25,7 @@ Works for **any** side-scrolling subgenre and **any** engine (Godot, Unity, Game
 
 ```text
 skills/sidescroller/
-├── SKILL.md                                # Core mental model, 6-step workflow, Scored Audit Mode, Anti-Pattern Audit
+├── SKILL.md                                # Core mental model, 6-step workflow, Mandatory Tuning Table gate, Scored Audit Mode, Anti-Pattern Audit
 └── references/
     ├── game-feel-and-physics.md            # Pittman jump math, Celeste forgiveness stack + pseudocode, crisp vs. momentum vs. committed arcs
     ├── camera-and-readability.md           # Scroll Back camera + pseudocode, 2.5D sweeps, parallax bands, figure-ground, Squint Test
