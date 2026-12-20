@@ -82,9 +82,10 @@ Whenever you build or tune a side-scroller's controls, camera, or combat, **do n
 | :--- | :--- | :--- | :--- |
 | **Jump Math** | Apex height ($h$), time-to-apex ($t$), derived $v_0$ / $g$, fall gravity mult | e.g. `4.0 tiles / 0.35 s / 2.0×` | `file:line` |
 | **Forgiveness** | Coyote time, jump buffer, jump-cut mult, apex grav mult, corner correction | e.g. `100 ms / 120 ms / 0.45× / 0.5× / 4 px` | `file:line` |
-| **Movement** | Ground accel/decel, turnaround mult, air control %, max fall speed | e.g. `...` | `file:line` |
-| **Camera** | Horizontal lookahead, deadzone, vertical jump window, damping speed | e.g. `...` | `file:line` |
-| **Combat & Hitboxes** | Player hurtbox inset, enemy/hazard bias, hitstop frames, i-frames, shake decay | e.g. `...` | `file:line` |
+| **Movement** | Ground/ship accel & decel, turnaround mult, air control %, max speed / fall cap | e.g. `...` | `file:line` |
+| **Camera** | Horizontal lookahead, deadzone, vertical jump window, damping speed, 2.5D sweep bounds | e.g. `...` | `file:line` |
+| **Combat & Hitboxes** | Player hurtbox vs. visual bounds, enemy/hazard bias, hitstop frames, i-frames, shake decay | e.g. `core 4 px vs 32 px ship / 4 f / 1.0 s` | `file:line` |
+| **Subgenre Receipts** | Shmup bullet speed & sightline ms, respawn/power-up retention, Z-lane depth, aim-lock, or checkpoint spacing | e.g. `>=400 ms sightline / keep gunpod on respawn` | `file:line` |
 
 If any applicable feel parameter is missing or left as an arbitrary magic constant, fix it before declaring the build done.
 
